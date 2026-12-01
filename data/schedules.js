@@ -3,7 +3,7 @@
    export/import JSON so you can add, delete, or replace gyms later. */
 window.AF_SEED = {
   version: 1,
-  lastCheckedAt: "2026-11-18",
+  lastCheckedAt: "2026-12-02",
   gyms: [
     {
       id: "mountbatten",
@@ -14,14 +14,14 @@ window.AF_SEED = {
       whatsappLabel: "WhatsApp",
       bookingUrl: "https://www.wellnessliving.com/rs/schedule/afc_singapore?k_business=823453&k_class_tab=78711&uid=0&id_class_tab=1",
       bookingNote: "Book online via WellnessLiving. WhatsApp 9276 0599 also works.",
-      scheduleRev: 1,
+      scheduleRev: 2,
       notes: "",
       classes: [
         { id: "mb-mon-1900-boxing", day: "mon", name: "Boxing Class", start: "19:00", end: "20:00", instructor: "Rossufyan" },
         { id: "mb-tue-1200-yogalate", day: "tue", name: "Yogalate", start: "12:00", end: "13:00", instructor: "Levian" },
         { id: "mb-tue-1800-yoga", day: "tue", name: "Yoga", start: "18:00", end: "19:00", instructor: "Levian" },
         { id: "mb-tue-1900-kickboxing", day: "tue", name: "Cardio / Kickboxing", start: "19:00", end: "20:00", instructor: "Levian" },
-        { id: "mb-tue-1930-run", day: "tue", name: "Run Club", start: "19:30", end: "20:30", instructor: "Andy" },
+        { id: "mb-tue-1930-run", day: "tue", name: "HYROX Engine", start: "19:30", end: "20:30", instructor: "Andy" },
         { id: "mb-wed-1800-pilates", day: "wed", name: "Pilates", start: "18:00", end: "19:00", instructor: "Levian" },
         { id: "mb-wed-1900-boxing", day: "wed", name: "Boxing Class", start: "19:00", end: "20:00", instructor: "Rossufyan" },
         { id: "mb-thu-1900-boxing", day: "thu", name: "Boxing Class", start: "19:00", end: "20:00", instructor: "Rossufyan" },
@@ -40,7 +40,7 @@ window.AF_SEED = {
       whatsappLabel: "",
       bookingUrl: "https://www.wellnessliving.com/rs/schedule/afc_singapore?k_business=823453&k_class_tab=78649&uid=0&id_class_tab=1",
       bookingNote: "Book online via WellnessLiving.",
-      scheduleRev: 4,
+      scheduleRev: 5,
       notes: "",
       classes: [
         { id: "dh-tue-1830-yoga", day: "tue", name: "Yoga", start: "18:30", end: "19:15", instructor: "Alvelyn" },
@@ -51,7 +51,6 @@ window.AF_SEED = {
         { id: "dh-thu-1830-cardio", day: "thu", name: "Cardio", start: "18:30", end: "19:15", instructor: "Alvelyn" },
         { id: "dh-thu-1915-abt", day: "thu", name: "Strength/ABT", start: "19:15", end: "20:00", instructor: "Alvelyn" },
         { id: "dh-thu-2000-myo", day: "thu", name: "Myofascial Ball Release", start: "20:00", end: "20:45", instructor: "Alvelyn" },
-        { id: "dh-fri-1900-run-club", day: "fri", name: "Run Club", start: "19:00", end: "20:15", instructor: "Amirul" },
         { id: "dh-sat-1100-hybrid", day: "sat", name: "Hybrid", start: "11:00", end: "12:00", instructor: "Alvelyn" },
         { id: "dh-sat-1200-stretch", day: "sat", name: "Deep Stretch", start: "12:00", end: "13:00", instructor: "Alvelyn" },
         { id: "dh-sat-1400-kickboxing", day: "sat", name: "Kickboxing", start: "14:00", end: "15:00", instructor: "Bronson" }
@@ -284,12 +283,13 @@ window.AF_SEED = {
       whatsappLabel: "",
       bookingUrl: "https://www.wellnessliving.com/rs/schedule/afc_singapore?k_business=823453&k_class_tab=78712&uid=0&id_class_tab=1",
       bookingNote: "Book online via WellnessLiving.",
-      scheduleRev: 4,
+      scheduleRev: 5,
       notes: "2026 Group Class Schedule",
       classes: [
         { id: "tm-mon-1815-yoga", day: "mon", name: "Hatha Yoga", start: "18:15", end: "19:15", instructor: "Audrey" },
         { id: "tm-mon-1930-combat", day: "mon", name: "Body Combat", start: "19:30", end: "20:30", instructor: "Jun Yee" },
         { id: "tm-mon-2030-pump", day: "mon", name: "Body Pump", start: "20:30", end: "21:30", instructor: "Yoshiko" },
+        { id: "tm-tue-1830-zumba", day: "tue", name: "Zumba", start: "18:30", end: "19:30", instructor: "Lena" },
         { id: "tm-tue-1930-yoga", day: "tue", name: "Hatha Yoga", start: "19:30", end: "20:30", instructor: "Audrey" },
         { id: "tm-tue-2040-ride", day: "tue", name: "Ride & Lift", start: "20:40", end: "21:40", instructor: "Debra" },
         { id: "tm-wed-1830-combat", day: "wed", name: "Body Combat", start: "18:30", end: "19:30", instructor: "Jun Yee" },
@@ -300,9 +300,10 @@ window.AF_SEED = {
         { id: "tm-thu-2040-ride", day: "thu", name: "Ride & Lift", start: "20:40", end: "21:40", instructor: "Debra" },
         { id: "tm-fri-1230-pilates", day: "fri", name: "Mat Pilates", start: "12:30", end: "13:30", instructor: "Natasha" },
         { id: "tm-fri-1830-pump", day: "fri", name: "Body Pump", start: "18:30", end: "19:30", instructor: "Schmike" },
-        { id: "tm-fri-1930-hiit", day: "fri", name: "HIIT 45", start: "19:30", end: "20:15", instructor: "Khairul" },
+        { id: "tm-fri-1930-hiit", day: "fri", name: "HIIT 45", start: "19:30", end: "20:15", instructor: "Abdul" },
         { id: "tm-sat-1045-spin", day: "sat", name: "Spin", start: "10:45", end: "11:45", instructor: "Debra" },
         { id: "tm-sat-1200-combat", day: "sat", name: "Body Combat", start: "12:00", end: "13:00", instructor: "Philip" },
+        { id: "tm-sat-1330-soundbath", day: "sat", name: "Soundbath", start: "13:30", end: "14:30", instructor: "Yanyan" },
         { id: "tm-sat-1435-pump", day: "sat", name: "Body Pump", start: "14:35", end: "15:35", instructor: "Christopher" },
         { id: "tm-sun-1045-spin", day: "sun", name: "Spin", start: "10:45", end: "11:45", instructor: "Debra" },
         { id: "tm-sun-1230-pump", day: "sun", name: "Body Pump", start: "12:30", end: "13:30", instructor: "Christopher" },
@@ -354,7 +355,7 @@ window.AF_SEED = {
       whatsapp: "",
       whatsappLabel: "",
       bookingUrl: "https://www.wellnessliving.com/rs/schedule/afc_singapore?k_business=823453&k_class_tab=81567&uid=0&id_class_tab=1",
-      scheduleRev: 3,
+      scheduleRev: 4,
       bookingNote: "Book via the Wellness Living Achieve App.",
       notes: "",
       classes: [
@@ -363,7 +364,6 @@ window.AF_SEED = {
         { id: "ppasir-mon-2000-pump", day: "mon", name: "Body Pump", start: "20:00", end: "21:00", instructor: "Zovy" },
         { id: "ppasir-tue-1900-yoga", day: "tue", name: "Yoga", start: "19:00", end: "20:00", instructor: "Tiffany" },
         { id: "ppasir-tue-2000-pump", day: "tue", name: "Body Pump", start: "20:00", end: "21:00", instructor: "Christopher" },
-        { id: "ppasir-wed-1300-pilates", day: "wed", name: "Pilates", start: "13:00", end: "14:00", instructor: "Eka" },
         { id: "ppasir-wed-1900-combat", day: "wed", name: "Body Combat", start: "19:00", end: "20:00", instructor: "Rinaldi" },
         { id: "ppasir-wed-2000-pump", day: "wed", name: "Body Pump", start: "20:00", end: "21:00", instructor: "Christopher" },
         { id: "ppasir-thu-1800-pump", day: "thu", name: "Body Pump", start: "18:00", end: "19:00", instructor: "Ema" },

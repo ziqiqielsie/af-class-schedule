@@ -198,13 +198,10 @@ window.AF_SEED = {
       color: "#c97b4a",
       whatsapp: "89004077",
       whatsappLabel: "Book",
+      scheduleRev: 1,
       bookingNote: "Booking opens the day before. WhatsApp 8900 4077. Home members first.",
       notes: "",
       classes: [
-        { id: "mc-mon-1900-chair", day: "mon", name: "Chair Yoga", start: "19:00", end: "20:00" },
-        { id: "mc-tue-1900-hiit", day: "tue", name: "HIIT", start: "19:00", end: "19:30" },
-        { id: "mc-wed-1900-boxing", day: "wed", name: "Boxing", start: "19:00", end: "20:00" },
-        { id: "mc-thu-1900-muay", day: "thu", name: "Muay Thai", start: "19:00", end: "20:00" },
         { id: "mc-sat-0930-yin", day: "sat", name: "Yin Yoga", start: "09:30", end: "10:30" }
       ]
     },

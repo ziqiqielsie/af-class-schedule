@@ -1,4 +1,4 @@
-const CACHE = "af-classes-v29";
+const CACHE = "af-classes-v30";
 const ASSETS = [
   "./",
   "./index.html",
